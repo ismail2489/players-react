@@ -1,0 +1,16 @@
+import React from 'react'
+import PlayersList from './components/PlayersList/PlayersList'
+
+function App() {
+  
+
+  return (
+    <div className="App">
+      <h1 style={{ textAlign: "center", margin: "2rem 0" }}>Moroccan Football Players</h1>
+      <PlayersList />
+    </div>
+  )
+}
+
+export default App
+
