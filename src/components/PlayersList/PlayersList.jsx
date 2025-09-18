@@ -1,7 +1,7 @@
 
 import React from "react";
 import players from '../players.jsx';
-import Player from "../player/Player.jsx";
+import Player from "../Player/Player.jsx";
 import "./PlayersList.css";
 
 const PlayersList = () => {
@@ -12,8 +12,6 @@ const PlayersList = () => {
       ))}
 
 
-      <players />
-      <Player />
     </div>
   );
 };
